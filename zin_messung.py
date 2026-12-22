@@ -114,7 +114,7 @@ def puffer_anteil(name: str, p: float, n: int, seed: int, anzahl: int = C.PUFFER
         d = np.bincount(s, minlength=len(cum)) / n
         V = Z.zeilenraum(a.phi, d)
         A = V.T @ (a.phi.T @ (d[:, None] * (a.phi - pphi))) @ V
-        treffer += int(np.linalg.eigvals(A).real.min() < -1e-10)
+        treffer += int(np.linalg.eigvals(A).real.min() < -C.PUFFER_SCHWELLE)
     return treffer
 
 

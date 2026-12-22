@@ -137,7 +137,7 @@ def test_puffer_ziehung_und_stabilitaet_auf_anderem_weg():
         for t in range(10):
             d[_ziehe(cum, _uniform_python(C.PUFFER_SEED, W.STROM_REPLAY, i, t))] += 0.1
         A = (a.phi.T * d) @ (a.phi - a.P @ a.phi)
-        treffer += int((_nichtnull_realteile(A) < -1e-10).any())
+        treffer += int((_nichtnull_realteile(A) < -C.PUFFER_SCHWELLE).any())
     assert abs(treffer - T.puffer_zeile("lager52", 0.5)["anteil"]["10"]) <= 5
 
 

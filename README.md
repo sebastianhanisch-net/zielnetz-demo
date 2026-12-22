@@ -74,21 +74,22 @@ Sutton und Barto, Beispiel 11.1 (nach Tsitsiklis und Van Roy): Bei voller Anpass
 ### Replay
 
 Zieht man gleichverteilt aus einem Puffer, lernt man die Verteilung seines Inhalts. Je Fall 1 000 zufällig gefüllte Puffer, Zufalls-Seed 9 (Anteil mit instabiler Zusammensetzung in %; „Anteil“ ist der
-tatsächliche Anteil der gezielten Plätze bzw. von Zustand 7 an den Daten). Ein zweiter Zufalls-Seed (10) liegt im Diagramm daneben.
+tatsächliche Anteil der gezielten Plätze bzw. von Zustand 7 an den Daten). Ein zweiter Zufalls-Seed (10) liegt im Diagramm daneben. Als instabil zählt ein Puffer erst, wenn
+der kleinste Realteil unter −0,000001 liegt: Viele kleine Puffer haben einen Eigenwert genau null, den die Rechnung je nach Rechner um etwa 0,00000001 daneben ausgibt.
 
 | Fall | Verteilung selbst | N = 10 | N = 30 | N = 100 | N = 1 000 |
 |---|---|---|---|---|---|
-| Lager 5×2, Anteil 67 % | stabil | 29,2 | 14,5 | 2,2 | 0,0 |
-| Lager 5×2, Anteil 77 % | stabil | 49,3 | 38,7 | 30,0 | 3,5 |
-| Lager 5×2, Anteil 83 % | instabil | 61,8 | 66,1 | 76,2 | 98,6 |
-| Lager 5×2, Anteil 93 % | instabil | 82,0 | 94,6 | 100,0 | 100,0 |
-| Lager 3×2, Anteil 92 % | stabil | 45,3 | 31,9 | 18,7 | 0,1 |
-| Lager 3×2, Anteil 96 % | instabil | 66,4 | 64,4 | 73,6 | 97,7 |
+| Lager 5×2, Anteil 67 % | stabil | 29,0 | 14,5 | 2,2 | 0,0 |
+| Lager 5×2, Anteil 77 % | stabil | 48,7 | 38,7 | 30,0 | 3,5 |
+| Lager 5×2, Anteil 83 % | instabil | 61,4 | 66,1 | 76,2 | 98,6 |
+| Lager 5×2, Anteil 93 % | instabil | 81,8 | 94,6 | 100,0 | 100,0 |
+| Lager 3×2, Anteil 92 % | stabil | 44,9 | 31,5 | 18,7 | 0,1 |
+| Lager 3×2, Anteil 96 % | instabil | 66,1 | 63,9 | 73,6 | 97,7 |
 | Baird, Anteil 83 % in Zustand 7 | instabil | 0,2 | 6,9 | 31,6 | 98,9 |
 | Baird, Anteil 91 % in Zustand 7 | stabil | 0,0 | 0,2 | 0,3 | 0,0 |
 | Baird, gleichverteilt | instabil | 60,6 | 100,0 | 100,0 | 100,0 |
 
-Ein kleiner Puffer streut: er kann eine stabile Verteilung instabil machen (Lager 5×2 mit Anteil 67 %, N = 10: 29,2 % der Puffer) und eine instabile zufällig stabil (Anteil 83 %, N = 10: 38,2 %). Je größer
+Ein kleiner Puffer streut: er kann eine stabile Verteilung instabil machen (Lager 5×2 mit Anteil 67 %, N = 10: 29,0 % der Puffer) und eine instabile zufällig stabil (Anteil 83 %, N = 10: 38,6 %). Je größer
 der Puffer in diesen Fällen, desto näher kommt er am Ende an das Urteil der Verteilung, aber nicht Schritt für Schritt (Lager 3×2 mit Anteil 96 %: bei N = 30 etwas seltener instabil als bei N = 10). Bei
 N = 1 000 sind aus den stabilen Verteilungen nur wenige Puffer instabil, aus den instabilen fast alle (Zufalls-Seeds 9 bis 28: höchstens rund 6 % bzw. mindestens 96 %; Messung dieser README, nicht im
 Test).

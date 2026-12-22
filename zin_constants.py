@@ -32,6 +32,7 @@ DEFAULT_FALL = 0
 PUFFER_GROESSEN = (10, 30, 100, 1000)
 DEFAULT_PUFFER = 10
 PUFFER_ANZAHL = 1000                # so viele Puffer je Fall
+PUFFER_SCHWELLE = 1e-6              # „instabil“ = Realteil unter -PUFFER_SCHWELLE: Puffer mit Null-Eigenwert streuen je nach BLAS um etwa 1e-8, echte negative liegen darunter
 PUFFER_SEED = 9
 PUFFER_SEED_ZWEIT = 10              # Gegenprobe mit anderem Zufalls-Seed
 

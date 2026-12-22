@@ -163,7 +163,7 @@ def test_puffer_tabelle_der_readme_ist_die_der_daten():
             l, plaetze = ev.lager_von(z["name"])
             fall = f"{namen[z['name']]}, Anteil {round(100 * W.anteil_an_plaetzen(l, plaetze, z['p']))} %"
         assert _zeilen(fall, "instabil" if z["re_min"] < 0 else "stabil", *werte) in README, fall
-    assert "38,2 %" in README and T.puffer_zeile("lager52", 0.75)["anteil"]["10"] == 618
+    assert "38,6 %" in README and T.puffer_zeile("lager52", 0.75)["anteil"]["10"] == 614
     zeile = T.puffer_zeile("lager32", 0.9)["anteil"]
     assert zeile["30"] < zeile["10"] and "bei N = 30 etwas seltener instabil als bei N = 10" in README
     # die Zahlen über die Zufalls-Seeds 9 bis 28 stehen als „nicht im Test“ in der README; hier nur die beiden eingefrorenen Seeds gegen diese Schranken
