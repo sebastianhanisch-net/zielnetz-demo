@@ -1,0 +1,1171 @@
+{
+ "haeufigkeit": {
+  "zeilen": [
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "instabil": 2480,
+    "angepasst_stabil": 2065,
+    "nur_endlich": 14,
+    "nie": 401,
+    "nur_zwoelf": 12,
+    "nie_mit_anderem_alpha": {
+     "0.1": 0,
+     "1.0": 0,
+     "1.9": 57
+    },
+    "nie_bremst": 401,
+    "angepasst_ohne_k": 0
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "instabil": 3470,
+    "angepasst_stabil": 2754,
+    "nur_endlich": 23,
+    "nie": 693,
+    "nur_zwoelf": 21,
+    "nie_mit_anderem_alpha": {
+     "0.1": 0,
+     "1.0": 0,
+     "1.9": 58
+    },
+    "nie_bremst": 693,
+    "angepasst_ohne_k": 0
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.9,
+    "instabil": 582,
+    "angepasst_stabil": 574,
+    "nur_endlich": 2,
+    "nie": 6,
+    "nur_zwoelf": 2,
+    "nie_mit_anderem_alpha": {
+     "0.1": 0,
+     "1.0": 0,
+     "1.9": 2
+    },
+    "nie_bremst": 6,
+    "angepasst_ohne_k": 0
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.99,
+    "instabil": 630,
+    "angepasst_stabil": 618,
+    "nur_endlich": 4,
+    "nie": 8,
+    "nur_zwoelf": 4,
+    "nie_mit_anderem_alpha": {
+     "0.1": 0,
+     "1.0": 0,
+     "1.9": 0
+    },
+    "nie_bremst": 8,
+    "angepasst_ohne_k": 0
+   }
+  ],
+  "ausnahmen": [
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 4,
+    "station": 3,
+    "plaetze": [
+     1,
+     4,
+     11
+    ],
+    "rho": 1.0068,
+    "bereiche": [
+     [
+      35,
+      114
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 5,
+    "station": 3,
+    "plaetze": [
+     1,
+     5,
+     18
+    ],
+    "rho": 1.0047,
+    "bereiche": [
+     [
+      29,
+      128
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 6,
+    "station": 3,
+    "plaetze": [
+     1,
+     6,
+     21
+    ],
+    "rho": 1.0089,
+    "bereiche": [
+     [
+      41,
+      79
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 6,
+    "station": 3,
+    "plaetze": [
+     2,
+     6,
+     22
+    ],
+    "rho": 1.0122,
+    "bereiche": [
+     [
+      35,
+      66
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 6,
+    "station": 3,
+    "plaetze": [
+     6,
+     7,
+     21
+    ],
+    "rho": 1.0083,
+    "bereiche": [
+     [
+      124,
+      130
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 6,
+    "station": 3,
+    "plaetze": [
+     6,
+     9,
+     22
+    ],
+    "rho": 1.0071,
+    "bereiche": [
+     [
+      55,
+      172
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 5,
+    "tiefe": 3,
+    "station": 4,
+    "plaetze": [
+     1,
+     5,
+     6
+    ],
+    "rho": 1.001,
+    "bereiche": [
+     [
+      93,
+      207
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 3,
+    "plaetze": [
+     1,
+     5,
+     9
+    ],
+    "rho": 1.013,
+    "bereiche": [
+     [
+      21,
+      74
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 4,
+    "plaetze": [
+     1,
+     5,
+     8
+    ],
+    "rho": 1.0091,
+    "bereiche": [
+     [
+      46,
+      117
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 4,
+    "plaetze": [
+     1,
+     5,
+     14
+    ],
+    "rho": 1.0128,
+    "bereiche": [
+     [
+      28,
+      93
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 6,
+    "tiefe": 3,
+    "station": 5,
+    "plaetze": [
+     4,
+     8,
+     9
+    ],
+    "rho": 1.0003,
+    "bereiche": [
+     [
+      155,
+      503
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 4,
+    "plaetze": [
+     1,
+     7,
+     8
+    ],
+    "rho": 1.0071,
+    "bereiche": [
+     [
+      27,
+      118
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 5,
+    "plaetze": [
+     5,
+     7,
+     8
+    ],
+    "rho": 1.0009,
+    "bereiche": [
+     [
+      223,
+      254
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.9,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 5,
+    "plaetze": [
+     5,
+     8,
+     11
+    ],
+    "rho": 1.0026,
+    "bereiche": [
+     [
+      71,
+      352
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 4,
+    "tiefe": 5,
+    "station": 3,
+    "plaetze": [
+     2,
+     5,
+     18
+    ],
+    "rho": 1.0001,
+    "bereiche": [
+     [
+      62,
+      264
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 4,
+    "tiefe": 6,
+    "station": 3,
+    "plaetze": [
+     2,
+     6,
+     21
+    ],
+    "rho": 1.0002,
+    "bereiche": [
+     [
+      59,
+      273
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 3,
+    "station": 3,
+    "plaetze": [
+     3,
+     4,
+     8
+    ],
+    "rho": 1.0056,
+    "bereiche": [
+     [
+      237,
+      1740
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 3,
+    "station": 4,
+    "plaetze": [
+     3,
+     4,
+     8
+    ],
+    "rho": 1.0187,
+    "bereiche": [
+     [
+      350,
+      986
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 4,
+    "station": 3,
+    "plaetze": [
+     4,
+     5,
+     10
+    ],
+    "rho": 1.0135,
+    "bereiche": [
+     [
+      284,
+      1117
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 4,
+    "station": 4,
+    "plaetze": [
+     4,
+     5,
+     10
+    ],
+    "rho": 1.0224,
+    "bereiche": [
+     [
+      447,
+      723
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 3,
+    "plaetze": [
+     5,
+     6,
+     12
+    ],
+    "rho": 1.0153,
+    "bereiche": [
+     [
+      331,
+      1045
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 3,
+    "plaetze": [
+     5,
+     12,
+     23
+    ],
+    "rho": 1.0051,
+    "bereiche": [
+     [
+      546,
+      1642
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 3,
+    "plaetze": [
+     5,
+     13,
+     18
+    ],
+    "rho": 1.0081,
+    "bereiche": [
+     [
+      633,
+      1244
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 4,
+    "plaetze": [
+     5,
+     6,
+     12
+    ],
+    "rho": 1.0215,
+    "bereiche": [
+     [
+      584,
+      630
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 3,
+    "station": 3,
+    "plaetze": [
+     1,
+     3,
+     5
+    ],
+    "rho": 1.0116,
+    "bereiche": [
+     [
+      119,
+      474
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 3,
+    "station": 3,
+    "plaetze": [
+     3,
+     12,
+     16
+    ],
+    "rho": 1.0053,
+    "bereiche": [
+     [
+      517,
+      1207
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 3,
+    "station": 4,
+    "plaetze": [
+     1,
+     3,
+     5
+    ],
+    "rho": 1.0162,
+    "bereiche": [
+     [
+      95,
+      426
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 3,
+    "station": 4,
+    "plaetze": [
+     6,
+     7,
+     11
+    ],
+    "rho": 1.0025,
+    "bereiche": [
+     [
+      743,
+      3298
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 3,
+    "station": 5,
+    "plaetze": [
+     1,
+     3,
+     5
+    ],
+    "rho": 1.0193,
+    "bereiche": [
+     [
+      131,
+      368
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 3,
+    "plaetze": [
+     1,
+     4,
+     6
+    ],
+    "rho": 1.0158,
+    "bereiche": [
+     [
+      165,
+      306
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 3,
+    "plaetze": [
+     2,
+     3,
+     4
+    ],
+    "rho": 1.0116,
+    "bereiche": [
+     [
+      507,
+      771
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 4,
+    "plaetze": [
+     1,
+     4,
+     6
+    ],
+    "rho": 1.021,
+    "bereiche": [
+     [
+      134,
+      283
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 4,
+    "plaetze": [
+     2,
+     3,
+     4
+    ],
+    "rho": 1.0105,
+    "bereiche": [
+     [
+      348,
+      960
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 4,
+    "plaetze": [
+     4,
+     13,
+     22
+    ],
+    "rho": 1.003,
+    "bereiche": [
+     [
+      655,
+      1835
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 4,
+    "plaetze": [
+     8,
+     9,
+     14
+    ],
+    "rho": 1.0049,
+    "bereiche": [
+     [
+      975,
+      2082
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 5,
+    "plaetze": [
+     4,
+     5,
+     15
+    ],
+    "rho": 1.0058,
+    "bereiche": [
+     [
+      212,
+      1284
+     ]
+    ]
+   },
+   {
+    "art": "linear",
+    "anteil": 0.99,
+    "gaenge": 6,
+    "tiefe": 4,
+    "station": 5,
+    "plaetze": [
+     4,
+     6,
+     11
+    ],
+    "rho": 1.0018,
+    "bereiche": [
+     [
+      253,
+      1929
+     ]
+    ]
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 6,
+    "station": 0,
+    "plaetze": [
+     12,
+     17,
+     21
+    ],
+    "rho": 1.0076,
+    "bereiche": [
+     [
+      48,
+      99
+     ]
+    ]
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.9,
+    "gaenge": 4,
+    "tiefe": 6,
+    "station": 3,
+    "plaetze": [
+     0,
+     4,
+     7
+    ],
+    "rho": 1.0076,
+    "bereiche": [
+     [
+      48,
+      99
+     ]
+    ]
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 0,
+    "plaetze": [
+     10,
+     14,
+     18
+    ],
+    "rho": 1.0001,
+    "bereiche": [
+     [
+      293,
+      1452
+     ]
+    ]
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 0,
+    "plaetze": [
+     15,
+     19,
+     23
+    ],
+    "rho": 1.0034,
+    "bereiche": [
+     [
+      355,
+      1475
+     ]
+    ]
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 4,
+    "plaetze": [
+     0,
+     4,
+     6
+    ],
+    "rho": 1.0034,
+    "bereiche": [
+     [
+      355,
+      1475
+     ]
+    ]
+   },
+   {
+    "art": "gang+tiefe",
+    "anteil": 0.99,
+    "gaenge": 5,
+    "tiefe": 5,
+    "station": 4,
+    "plaetze": [
+     5,
+     9,
+     11
+    ],
+    "rho": 1.0001,
+    "bereiche": [
+     [
+      293,
+      1452
+     ]
+    ]
+   }
+  ],
+  "drei_platz_mengen": 50896,
+  "erste_stabile_max": 8078,
+  "erste_stabile_median": 96.0
+ },
+ "puffer": [
+  {
+   "name": "lager52",
+   "p": 0.5,
+   "re_min": 0.027893799145755276,
+   "anteil": {
+    "10": 292,
+    "30": 145,
+    "100": 22,
+    "1000": 0
+   },
+   "anteil_zweit": {
+    "10": 294,
+    "30": 143,
+    "100": 22,
+    "1000": 0
+   }
+  },
+  {
+   "name": "lager52",
+   "p": 0.65,
+   "re_min": 0.008763550100017885,
+   "anteil": {
+    "10": 493,
+    "30": 387,
+    "100": 300,
+    "1000": 35
+   },
+   "anteil_zweit": {
+    "10": 493,
+    "30": 420,
+    "100": 299,
+    "1000": 53
+   }
+  },
+  {
+   "name": "lager52",
+   "p": 0.75,
+   "re_min": -0.01152630519018453,
+   "anteil": {
+    "10": 618,
+    "30": 661,
+    "100": 762,
+    "1000": 986
+   },
+   "anteil_zweit": {
+    "10": 621,
+    "30": 664,
+    "100": 755,
+    "1000": 993
+   }
+  },
+  {
+   "name": "lager52",
+   "p": 0.9,
+   "re_min": -0.04590725598136593,
+   "anteil": {
+    "10": 820,
+    "30": 946,
+    "100": 1000,
+    "1000": 1000
+   },
+   "anteil_zweit": {
+    "10": 846,
+    "30": 964,
+    "100": 999,
+    "1000": 1000
+   }
+  },
+  {
+   "name": "lager32",
+   "p": 0.8,
+   "re_min": 0.020438780064057697,
+   "anteil": {
+    "10": 453,
+    "30": 319,
+    "100": 187,
+    "1000": 1
+   },
+   "anteil_zweit": {
+    "10": 510,
+    "30": 341,
+    "100": 175,
+    "1000": 2
+   }
+  },
+  {
+   "name": "lager32",
+   "p": 0.9,
+   "re_min": -0.010570497838147192,
+   "anteil": {
+    "10": 664,
+    "30": 644,
+    "100": 736,
+    "1000": 977
+   },
+   "anteil_zweit": {
+    "10": 710,
+    "30": 652,
+    "100": 726,
+    "1000": 968
+   }
+  },
+  {
+   "name": "baird",
+   "p": 0.8,
+   "re_min": -0.006142857142857221,
+   "anteil": {
+    "10": 2,
+    "30": 69,
+    "100": 316,
+    "1000": 989
+   },
+   "anteil_zweit": {
+    "10": 1,
+    "30": 56,
+    "100": 324,
+    "1000": 989
+   }
+  },
+  {
+   "name": "baird",
+   "p": 0.9,
+   "re_min": 0.009428571428571978,
+   "anteil": {
+    "10": 0,
+    "30": 2,
+    "100": 3,
+    "1000": 0
+   },
+   "anteil_zweit": {
+    "10": 0,
+    "30": 1,
+    "100": 4,
+    "1000": 0
+   }
+  },
+  {
+   "name": "baird",
+   "p": 0.0,
+   "re_min": -0.23925046420245905,
+   "anteil": {
+    "10": 606,
+    "30": 1000,
+    "100": 1000,
+    "1000": 1000
+   },
+   "anteil_zweit": {
+    "10": 641,
+    "30": 1000,
+    "100": 1000,
+    "1000": 1000
+   }
+  }
+ ],
+ "dubletten": [
+  {
+   "name": "lager52",
+   "re_vorher": -0.04590725598136593,
+   "re_gleich": 0.03220122962491053
+  },
+  {
+   "name": "lager32",
+   "re_vorher": -0.010570497838147192,
+   "re_gleich": 0.2000000000000002
+  },
+  {
+   "name": "baird",
+   "re_vorher": -0.23925046420245905,
+   "re_gleich": -0.23925046420245905
+  }
+ ],
+ "stichproben": [
+  {
+   "name": "baird",
+   "k": 1,
+   "median": null,
+   "q90": null,
+   "ueber_start": 100
+  },
+  {
+   "name": "baird",
+   "k": 10,
+   "median": 6.821210263296962e-13,
+   "q90": 7.105427357601002e-13,
+   "ueber_start": 0
+  },
+  {
+   "name": "baird",
+   "k": 100,
+   "median": 5.491121666229021,
+   "q90": 5.494344753391072,
+   "ueber_start": 0
+  },
+  {
+   "name": "baird",
+   "k": 1000,
+   "median": 82.84644181948732,
+   "q90": 82.84644181948732,
+   "ueber_start": 0
+  },
+  {
+   "name": "baird",
+   "k": 3000,
+   "median": 101.29079240098602,
+   "q90": 101.29079240098602,
+   "ueber_start": 0
+  },
+  {
+   "name": "lager32",
+   "k": 1,
+   "median": null,
+   "q90": null,
+   "ueber_start": 100
+  },
+  {
+   "name": "lager32",
+   "k": 10,
+   "median": 3.5661930547045567e+92,
+   "q90": 8.112531267943522e+102,
+   "ueber_start": 100
+  },
+  {
+   "name": "lager32",
+   "k": 100,
+   "median": 0.0,
+   "q90": 7.401486830834378e-17,
+   "ueber_start": 0
+  },
+  {
+   "name": "lager32",
+   "k": 1000,
+   "median": 1.4171575662507748e-05,
+   "q90": 0.00030050874531926014,
+   "ueber_start": 0
+  },
+  {
+   "name": "lager32",
+   "k": 3000,
+   "median": 0.021793776611988377,
+   "q90": 0.1856560286573275,
+   "ueber_start": 0
+  },
+  {
+   "name": "lager52",
+   "k": 1,
+   "median": 9.980816474162495e+153,
+   "q90": 2.32691525003713e+157,
+   "ueber_start": 100
+  },
+  {
+   "name": "lager52",
+   "k": 10,
+   "median": 1.2876901566901726e+122,
+   "q90": 2.8729005648263523e+125,
+   "ueber_start": 100
+  },
+  {
+   "name": "lager52",
+   "k": 100,
+   "median": 2.3420590761878906e+45,
+   "q90": 1.0421770444336985e+47,
+   "ueber_start": 100
+  },
+  {
+   "name": "lager52",
+   "k": 1000,
+   "median": 773093.0819569513,
+   "q90": 2298649.967686763,
+   "ueber_start": 100
+  },
+  {
+   "name": "lager52",
+   "k": 3000,
+   "median": 113.18104936419007,
+   "q90": 200.60684485197925,
+   "ueber_start": 100
+  }
+ ]
+}
