@@ -42,8 +42,8 @@ Schrittmaß 0,5/λmax, sofern nichts anderes steht.
 | Welche Perioden sind stabil? | Baird: k = 4 bis 20 000. Lager 3×2: k = 12 bis 20 000. Lager 5×2: keine von 1 bis 20 000, auch bei den sechs anderen Schrittmaßen (0,025 bis 1,9/λmax) keine. |
 | Hängt die untere Grenze am Schrittmaß? | Ja. Baird: 58, 15, 7, 4, 2 bei 0,025, 0,1, 0,25, 0,5, ab 1,0/λmax. Lager 3×2: 218, 55, 23, 12, 6, 4 bei 0,025 bis 1,5/λmax. |
 | Sind die stabilen Perioden zusammenhängend? | Nicht immer: Lager 3×2 bei 1,9/λmax ist k = 2 stabil, k = 3 nicht, ab k = 4 wieder. |
-| Sind längere Perioden besser? | Nicht beliebig: knapp über der Grenze kann länger schneller sein, sehr lange Perioden bremsen. Nach 30 000 Schritten: Lager 3×2 Fehler 0,0065 bei k = 12 und 0 (bis auf Rundung) bei k = 20; Baird (Start-Fehler 104) 0 bei k = 10, 5,49 bei k = 100, 82,80 bei k = 1 000. |
-| Sieht Lager 5×2 nur geheilt aus? | Mit k = 3 000 (Start 1,73): Fehler 0,907 nach 3 000 Schritten, 115 nach 30 000, 3,8·10¹⁹ nach 300 000. |
+| Sind längere Perioden besser? | Nicht beliebig: knapp über der Grenze kann länger schneller sein, sehr lange Perioden bremsen. Nach 30 000 Schritten: Lager 3×2 Fehler 0,0065 bei k = 12 und 0 (bis auf Rundung) bei k = 20; Baird (Start-Fehler 104) 0 bei k = 10, 5,49 bei k = 100, 82,80 bei k = 1 000. Bei langen Perioden (geprüft k = 100 bis 20 000) liegt der Baird-Fehler nach n Perioden bei 112 · 0,99^n: 30 000 Schritte sind bei k = 100 dreihundert Perioden, bei k = 1 000 dreißig. |
+| Sieht Lager 5×2 nur geheilt aus? | Mit k = 3 000 (Start 1,73): Fehler 0,907 nach 3 000 Schritten, 115 nach 30 000, 3,8·10¹⁹ nach 300 000. Die 0,907 sind kein Lernerfolg: Die erste Periode schätzt an allen neun Plätzen −1, nach zwei Perioden ist der Fehler 1,18, nach drei 2,81. |
 | Wo käme das Lernen an? | Am TD-Punkt, bei jedem k derselbe (S_k ist für 0 < α < 2/λmax regulär). Baird und Lager 3×2: Fehler 0 (bis auf Rundung). Lager 5×2: Fehler 2,62, schlechter als nichts zu lernen (1,73); bei den sieben geprüften Schrittmaßen erreicht ihn keine Periode von 1 bis 20 000. |
 
 ### Wie oft hilft ein Zielnetz?
@@ -146,7 +146,7 @@ Gegenüber einer ersten, gröberen Messung:
 
 ## Tests
 
-227 Tests (`pytest tests`).
+229 Tests (`pytest tests`).
 
 - **Orakel:** die geschlossene Periodenabbildung gegen eine in reinem Python ausgeschriebene Schleife (mit und ohne Zielkopie), der Spektralradius gegen die Wachstumsrate der Schleife und gegen die
   Gelfand-Formel, k = 1 gegen gewöhnliches TD, sehr großes k gegen die direkte angepasste Iteration (Kleinste Quadrate), der TD-Punkt in Bruchrechnung, die Instabilitätszählung über die volle Matrix.

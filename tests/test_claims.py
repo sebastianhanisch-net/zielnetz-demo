@@ -106,6 +106,23 @@ def test_lager52_sieht_nur_geheilt_aus():
     assert _fehler("lager52", 3000, 300000) == pytest.approx(3.8e19, rel=0.03)
 
 
+def test_baird_fehler_nach_n_langen_perioden_ist_112_mal_099_hoch_n():
+    for k in (100, 1000, 3000, 20000):
+        for n in (1, 2, 10, 30, 300):
+            assert _fehler("baird", k, n * k) == pytest.approx(112 * 0.99 ** n, rel=1e-3), (k, n)
+    assert "nach n Perioden bei 112 · 0,99^n" in README
+
+
+def test_lager52_erste_periode_schaetzt_ueberall_minus_eins():
+    a = ev.aufgabe("lager52")
+    alpha = 0.5 / a.lambda_max
+    w = Z.zustand(a, alpha, 3000, 3000)[0]
+    assert len(a.r) == 9 and a.phi @ w == pytest.approx([-1.0] * 9, abs=1e-3)
+    assert _fehler("lager52", 3000, 6000) == pytest.approx(1.18, abs=0.005)
+    assert _fehler("lager52", 3000, 9000) == pytest.approx(2.81, abs=0.005)
+    assert "an allen neun Plätzen −1" in README
+
+
 def test_td_punkt_je_beispiel():
     for name in ("baird", "lager32"):
         a = ev.aufgabe(name)
